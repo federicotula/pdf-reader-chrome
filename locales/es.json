@@ -1,0 +1,66 @@
+{
+  "appName": "PDF Reader",
+
+  "btnAddUrl": "+ URL",
+  "btnAddFile": "+ Archivo",
+
+  "emptyTitle": "No hay PDFs guardados.",
+  "emptySubtitle": "Agrega uno con los botones de arriba.",
+
+  "urlDialogPrompt": "Pega la URL del PDF:",
+  "urlPlaceholder": "https://ejemplo.com/documento.pdf",
+  "btnCancel": "Cancelar",
+  "btnAdd": "Agregar",
+
+  "typeUrl": "URL",
+  "typeLocal": "Local",
+  "pageShort": "Pág. %1",
+  "noProgress": "Sin leer",
+  "tipDelete": "Eliminar",
+  "confirmDelete": "¿Eliminar \"%1\"?",
+
+  "viewerLoading": "Cargando…",
+  "pageIndicatorPrefix": "Pág.",
+
+  "tipPrev": "Página anterior (←)",
+  "tipNext": "Página siguiente (→)",
+  "btnErase": "✕ Borrar",
+  "tipErase": "Borrar resaltados (E)",
+  "tipEraseActive": "Salir del modo borrador (E)",
+  "btnFit": "Ajustar",
+  "tipFit": "Ajustar al ancho",
+  "tipZoomIn": "Ampliar (+)",
+  "tipZoomOut": "Reducir (-)",
+
+  "highlightLabel": "Resaltar:",
+  "colorYellow": "Amarillo",
+  "colorGreen": "Verde",
+  "colorBlue": "Azul",
+  "colorPink": "Rosa",
+  "colorOrange": "Naranja",
+  "colorViolet": "Violeta",
+  "tipClose": "Cerrar",
+  "btnClose": "Cerrar",
+
+  "errNoPdfId": "No se especificó un PDF.",
+  "errNotFound": "PDF no encontrado en la base de datos.",
+  "errLoad": "Error al cargar el PDF: %1",
+
+  "langLabel": "Idioma",
+
+  "btnNote": "📝 Nota",
+  "tipNote": "Agregar nota (N)",
+  "tipNoteActive": "Salir del modo nota (N)",
+  "notePlaceholder": "Escribe tu nota…",
+  "noteSide": "Lado:",
+  "noteSideLeft": "Izquierda",
+  "noteSideRight": "Derecha",
+  "noteColor": "Color:",
+  "btnSaveNote": "Guardar",
+  "btnCancelNote": "Cancelar",
+  "tipEditNote": "Editar nota",
+  "tipDeleteNote": "Eliminar nota",
+
+  "btnAddCurrentPdf": "+ Agregar a la lista",
+  "alreadyInList": "Ya agregado"
+}

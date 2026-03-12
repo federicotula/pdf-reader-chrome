@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PDF Reader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <span class="logo" data-i18n="appName">PDF Reader</span>
+    <div class="header-right">
+      <div class="add-buttons">
+        <button id="btnAddUrl" data-i18n="btnAddUrl">+ URL</button>
+        <label class="btn-add">
+          <span data-i18n="btnAddFile">+ Archivo</span>
+          <input type="file" id="fileInput" accept=".pdf" hidden>
+        </label>
+      </div>
+      <select id="langSelect" title="Language / Idioma">
+        <!-- options populated by JS -->
+      </select>
+    </div>
+  </div>
+
+  <div id="pdfList" class="pdf-list">
+    <div class="empty">
+      <p data-i18n="emptyTitle">No hay PDFs guardados.</p>
+      <p data-i18n="emptySubtitle">Agrega uno con los botones de arriba.</p>
+    </div>
+  </div>
+
+  <!-- URL dialog -->
+  <div id="urlDialog" class="dialog hidden">
+    <p data-i18n="urlDialogPrompt">Pega la URL del PDF:</p>
+    <input type="text" id="urlInput" data-i18n="urlPlaceholder" data-i18n-attr="placeholder">
+    <div class="dialog-buttons">
+      <button id="btnCancelUrl" data-i18n="btnCancel">Cancelar</button>
+      <button id="btnConfirmUrl" class="primary" data-i18n="btnAdd">Agregar</button>
+    </div>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

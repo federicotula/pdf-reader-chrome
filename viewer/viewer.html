@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>PDF Reader</title>
+  <link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+  <div id="toolbar">
+    <div class="toolbar-left">
+      <button id="btnPrev" data-i18n="tipPrev" data-i18n-attr="title">&#8592;</button>
+      <span id="pageIndicator">
+        <span data-i18n="pageIndicatorPrefix">Pág.</span>
+        <span id="currentPage">–</span> / <span id="totalPages">–</span>
+      </span>
+      <button id="btnNext" data-i18n="tipNext" data-i18n-attr="title">&#8594;</button>
+    </div>
+
+    <div class="toolbar-center" id="pdfTitle"></div>
+
+    <div class="toolbar-right">
+      <button id="btnEraser" data-i18n="btnErase">✕ Borrar</button>
+      <button id="btnNote"   data-i18n="btnNote">📝 Nota</button>
+      <div class="toolbar-divider"></div>
+      <button id="btnZoomOut" data-i18n="tipZoomOut" data-i18n-attr="title">−</button>
+      <span id="zoomLabel">100%</span>
+      <button id="btnZoomIn"  data-i18n="tipZoomIn"  data-i18n-attr="title">+</button>
+      <button id="btnZoomFit" data-i18n="btnFit">Ajustar</button>
+    </div>
+  </div>
+
+  <div id="viewer"></div>
+
+  <!-- Color picker -->
+  <div id="colorPicker" class="hidden">
+    <span class="cp-label" data-i18n="highlightLabel">Resaltar:</span>
+    <div class="cp-colors">
+      <button class="cp-color" data-color="#FFD600" style="background:#FFD600" data-i18n="colorYellow" data-i18n-attr="title"></button>
+      <button class="cp-color" data-color="#00C853" style="background:#00C853" data-i18n="colorGreen"  data-i18n-attr="title"></button>
+      <button class="cp-color" data-color="#2979FF" style="background:#2979FF" data-i18n="colorBlue"   data-i18n-attr="title"></button>
+      <button class="cp-color" data-color="#FF4081" style="background:#FF4081" data-i18n="colorPink"   data-i18n-attr="title"></button>
+      <button class="cp-color" data-color="#FF6D00" style="background:#FF6D00" data-i18n="colorOrange" data-i18n-attr="title"></button>
+      <button class="cp-color" data-color="#D500F9" style="background:#D500F9" data-i18n="colorViolet" data-i18n-attr="title"></button>
+    </div>
+    <button id="cpClose" data-i18n="tipClose" data-i18n-attr="title">✕</button>
+  </div>
+
+  <!-- Error overlay -->
+  <div id="errorOverlay" class="hidden">
+    <div class="error-box">
+      <p id="errorMsg"></p>
+      <button id="btnErrorClose" data-i18n="btnClose">Cerrar</button>
+    </div>
+  </div>
+
+  <script type="module" src="viewer.js"></script>
+</body>
+</html>

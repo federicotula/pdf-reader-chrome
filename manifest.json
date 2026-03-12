@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "PDF Reader",
+  "version": "1.0.0",
+  "description": "Lee PDFs con resaltado de texto y seguimiento de progreso de lectura.",
+  "permissions": ["storage", "tabs", "webRequest"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "PDF Reader"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["viewer/viewer.html", "lib/*", "locales/*"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

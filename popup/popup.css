@@ -1,0 +1,243 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  width: 360px;
+  min-height: 200px;
+  max-height: 560px;
+  display: flex;
+  flex-direction: column;
+  background: #f9fafb;
+  color: #111;
+  overflow: hidden;
+}
+
+/* ── Header ── */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  background: #1e293b;
+  color: #fff;
+  flex-shrink: 0;
+  gap: 8px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0.01em;
+}
+
+.add-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.add-buttons button,
+.btn-add {
+  padding: 5px 11px;
+  font-size: 12px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background: #334155;
+  color: #cbd5e1;
+  transition: background 0.15s;
+  user-select: none;
+}
+
+.add-buttons button:hover,
+.btn-add:hover {
+  background: #475569;
+  color: #fff;
+}
+
+#langSelect {
+  background: #334155;
+  color: #cbd5e1;
+  border: none;
+  border-radius: 5px;
+  padding: 4px 6px;
+  font-size: 12px;
+  cursor: pointer;
+  outline: none;
+}
+
+#langSelect:hover {
+  background: #475569;
+}
+
+/* ── PDF list ── */
+.pdf-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 0;
+}
+
+.empty {
+  padding: 32px 16px;
+  text-align: center;
+  color: #94a3b8;
+  line-height: 1.6;
+}
+
+.pdf-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  border-bottom: 1px solid #e2e8f0;
+  transition: background 0.12s;
+  position: relative;
+}
+
+.pdf-item:hover {
+  background: #f1f5f9;
+}
+
+.pdf-icon {
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.pdf-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.pdf-name {
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 13px;
+  color: #1e293b;
+}
+
+.pdf-meta {
+  font-size: 11px;
+  color: #94a3b8;
+  margin-top: 2px;
+}
+
+.pdf-progress {
+  margin-top: 5px;
+  height: 3px;
+  background: #e2e8f0;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.pdf-progress-bar {
+  height: 100%;
+  background: #3b82f6;
+  border-radius: 2px;
+  transition: width 0.3s;
+}
+
+.btn-delete {
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 2px 4px;
+  border-radius: 4px;
+  opacity: 0;
+  transition: opacity 0.15s, color 0.15s;
+}
+
+.pdf-item:hover .btn-delete {
+  opacity: 1;
+}
+
+.btn-delete:hover {
+  color: #ef4444;
+}
+
+/* ── URL Dialog ── */
+.dialog {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  gap: 12px;
+  z-index: 10;
+}
+
+.dialog.hidden {
+  display: none;
+}
+
+.dialog p {
+  color: #fff;
+  font-weight: 500;
+  font-size: 14px;
+  text-align: center;
+}
+
+.dialog input {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #475569;
+  background: #1e293b;
+  color: #f8fafc;
+  font-size: 13px;
+  outline: none;
+}
+
+.dialog input:focus {
+  border-color: #3b82f6;
+}
+
+.dialog-buttons {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  justify-content: flex-end;
+}
+
+.dialog-buttons button {
+  padding: 7px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  background: #334155;
+  color: #cbd5e1;
+  transition: background 0.15s;
+}
+
+.dialog-buttons button.primary {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.dialog-buttons button:hover {
+  opacity: 0.85;
+}
+
+/* scrollbar */
+.pdf-list::-webkit-scrollbar { width: 5px; }
+.pdf-list::-webkit-scrollbar-track { background: transparent; }
+.pdf-list::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }

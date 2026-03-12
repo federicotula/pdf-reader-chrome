@@ -1,0 +1,66 @@
+{
+  "appName": "PDF Reader",
+
+  "btnAddUrl": "+ URL",
+  "btnAddFile": "+ File",
+
+  "emptyTitle": "No PDFs saved.",
+  "emptySubtitle": "Add one using the buttons above.",
+
+  "urlDialogPrompt": "Paste the PDF URL:",
+  "urlPlaceholder": "https://example.com/document.pdf",
+  "btnCancel": "Cancel",
+  "btnAdd": "Add",
+
+  "typeUrl": "URL",
+  "typeLocal": "Local",
+  "pageShort": "Page %1",
+  "noProgress": "Not started",
+  "tipDelete": "Delete",
+  "confirmDelete": "Delete \"%1\"?",
+
+  "viewerLoading": "Loading…",
+  "pageIndicatorPrefix": "Page",
+
+  "tipPrev": "Previous page (←)",
+  "tipNext": "Next page (→)",
+  "btnErase": "✕ Erase",
+  "tipErase": "Erase highlights (E)",
+  "tipEraseActive": "Exit erase mode (E)",
+  "btnFit": "Fit",
+  "tipFit": "Fit to width",
+  "tipZoomIn": "Zoom in (+)",
+  "tipZoomOut": "Zoom out (-)",
+
+  "highlightLabel": "Highlight:",
+  "colorYellow": "Yellow",
+  "colorGreen": "Green",
+  "colorBlue": "Blue",
+  "colorPink": "Pink",
+  "colorOrange": "Orange",
+  "colorViolet": "Purple",
+  "tipClose": "Close",
+  "btnClose": "Close",
+
+  "errNoPdfId": "No PDF specified.",
+  "errNotFound": "PDF not found in the database.",
+  "errLoad": "Error loading PDF: %1",
+
+  "langLabel": "Language",
+
+  "btnNote": "📝 Note",
+  "tipNote": "Add note (N)",
+  "tipNoteActive": "Exit note mode (N)",
+  "notePlaceholder": "Write your note…",
+  "noteSide": "Side:",
+  "noteSideLeft": "Left",
+  "noteSideRight": "Right",
+  "noteColor": "Color:",
+  "btnSaveNote": "Save",
+  "btnCancelNote": "Cancel",
+  "tipEditNote": "Edit note",
+  "tipDeleteNote": "Delete note",
+
+  "btnAddCurrentPdf": "+ Add to list",
+  "alreadyInList": "Already added"
+}
