@@ -1,0 +1,66 @@
+{
+  "appName": "PDF 阅读器",
+
+  "btnAddUrl": "+ 网址",
+  "btnAddFile": "+ 文件",
+
+  "emptyTitle": "没有已保存的 PDF。",
+  "emptySubtitle": "请使用上方按钮添加。",
+
+  "urlDialogPrompt": "粘贴 PDF 网址：",
+  "urlPlaceholder": "https://example.com/document.pdf",
+  "btnCancel": "取消",
+  "btnAdd": "添加",
+
+  "typeUrl": "网址",
+  "typeLocal": "本地",
+  "pageShort": "第 %1 页",
+  "noProgress": "未开始",
+  "tipDelete": "删除",
+  "confirmDelete": "删除 \"%1\"？",
+
+  "viewerLoading": "加载中…",
+  "pageIndicatorPrefix": "第",
+
+  "tipPrev": "上一页 (←)",
+  "tipNext": "下一页 (→)",
+  "btnErase": "✕ 擦除",
+  "tipErase": "擦除高亮 (E)",
+  "tipEraseActive": "退出擦除模式 (E)",
+  "btnFit": "适应宽度",
+  "tipFit": "适应宽度",
+  "tipZoomIn": "放大 (+)",
+  "tipZoomOut": "缩小 (-)",
+
+  "highlightLabel": "高亮：",
+  "colorYellow": "黄色",
+  "colorGreen": "绿色",
+  "colorBlue": "蓝色",
+  "colorPink": "粉色",
+  "colorOrange": "橙色",
+  "colorViolet": "紫色",
+  "tipClose": "关闭",
+  "btnClose": "关闭",
+
+  "errNoPdfId": "未指定 PDF。",
+  "errNotFound": "数据库中未找到该 PDF。",
+  "errLoad": "加载 PDF 时出错：%1",
+
+  "langLabel": "语言",
+
+  "btnNote": "📝 备注",
+  "tipNote": "添加备注 (N)",
+  "tipNoteActive": "退出备注模式 (N)",
+  "notePlaceholder": "写下你的备注…",
+  "noteSide": "位置：",
+  "noteSideLeft": "左侧",
+  "noteSideRight": "右侧",
+  "noteColor": "颜色：",
+  "btnSaveNote": "保存",
+  "btnCancelNote": "取消",
+  "tipEditNote": "编辑备注",
+  "tipDeleteNote": "删除备注",
+
+  "btnAddCurrentPdf": "+ 添加到列表",
+  "alreadyInList": "已添加"
+}

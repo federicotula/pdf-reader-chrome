@@ -6,6 +6,7 @@ const DEFAULT_LANG = 'es';
 export const SUPPORTED_LANGS = [
   { code: 'es', label: 'Español' },
   { code: 'en', label: 'English' },
+  { code: 'zh', label: '中文' },
 ];
 
 let strings = {};
